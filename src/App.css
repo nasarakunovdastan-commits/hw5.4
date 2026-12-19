@@ -1,0 +1,17 @@
+.App {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #120704;
+}
+
+section[id] {
+  scroll-margin-top: 70px;
+}

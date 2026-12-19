@@ -1,0 +1,336 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Rye&family=Special+Elite&display=swap");
+
+@font-face {
+  font-family: 'ChineseRocks';
+  src: url('/fonts/chinese_rocks_rg.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.hero_block {
+  position: relative;
+  background: url("assets/backg.png") no-repeat center;
+  background-size: cover;
+  height: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 0 8%;
+  overflow: hidden;
+  color: #f3e6c8;
+  font-family: "Special Elite", "Courier New", monospace;
+}
+
+.hero_block::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(20, 8, 4, 0.92) 0%,
+      rgba(20, 8, 4, 0.55) 55%,
+      rgba(20, 8, 4, 0.25) 100%
+    ),
+    radial-gradient(
+      ellipse at center,
+      transparent 40%,
+      rgba(0, 0, 0, 0.75) 100%
+    );
+  pointer-events: none;
+}
+
+.hero_block::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 140px;
+  background: linear-gradient(to top, #120704, transparent);
+  pointer-events: none;
+}
+
+.hero_block__content,
+.hero_block__poster {
+  position: relative;
+  z-index: 1;
+}
+
+.hero_block__content {
+  max-width: 620px;
+}
+
+.hero_block__eyebrow {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.hero_block__title {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  justify-content: start;
+  align-items: center;
+  column-gap: 14px;
+  margin: 0;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 0.95;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.7));
+}
+
+.hero_block__title-top {
+  grid-column: 1;
+  grid-row: 1;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: clamp(54px, 7.5vw, 104px);
+  letter-spacing: 3px;
+}
+
+.hero_block__title-bottom {
+  grid-column: 1;
+  grid-row: 2;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: clamp(44px, 6vw, 84px);
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+.hero_block__title-num {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: clamp(120px, 16vw, 230px);
+  line-height: 0.8;
+  color: #c8161d;
+}
+
+.hero_block__divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 24px 0;
+  color: #d6a85a;
+}
+
+.hero_block__divider span {
+  flex: 0 0 90px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d6a85a);
+}
+
+.hero_block__divider span:last-child {
+  background: linear-gradient(90deg, #d6a85a, transparent);
+}
+
+.hero_block__divider i {
+  font-style: normal;
+  font-size: 18px;
+}
+
+.hero_block__text {
+  font-size: 18px;
+  line-height: 1.65;
+  margin: 0 0 32px;
+  color: #e4d4ae;
+  max-width: 520px;
+}
+
+.hero_block__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 44px;
+}
+
+.hero_block__btn {
+  display: inline-block;
+  padding: 15px 30px;
+  font-family: "ChineseRocks", "Rye", serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 2px solid #c0271c;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.hero_block__btn--primary {
+  background: #c0271c;
+  color: #fff3d6;
+  box-shadow: 0 6px 0 #5b1410;
+}
+
+.hero_block__btn--primary:hover {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #5b1410;
+  background: #d4311f;
+}
+
+.hero_block__btn--ghost {
+  background: transparent;
+  color: #f3e6c8;
+  border-color: rgba(243, 230, 200, 0.6);
+}
+
+.hero_block__btn--ghost:hover {
+  background: rgba(243, 230, 200, 0.12);
+  border-color: #f3e6c8;
+}
+
+.hero_block__stats {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 22px 0 0;
+  border-top: 1px dashed rgba(214, 168, 90, 0.4);
+}
+
+.hero_block__stats strong {
+  display: block;
+  font-family: "ChineseRocks", "Rye", serif;
+  font-weight: 400;
+  font-size: 36px;
+  color: #d6a85a;
+}
+
+.hero_block__stats span {
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #bfae88;
+}
+
+.hero_block__poster {
+  flex: 0 0 300px;
+  transform: rotate(4deg);
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.7));
+  transition: transform 0.4s ease;
+}
+
+.hero_block__poster:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.hero_block__poster-inner {
+  padding: 26px 22px;
+  text-align: center;
+  color: #3a2410;
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 255, 255, 0.35),
+      transparent 50%
+    ),
+    linear-gradient(160deg, #e9d3a1, #c9a566);
+  border: 6px double #5a3a1a;
+  position: relative;
+}
+
+.hero_block__poster-inner::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #9a9a9a, #333);
+}
+
+.hero_block__poster-inner h2 {
+  font-family: "ChineseRocks", "Rye", serif;
+  font-weight: 400;
+  font-size: 56px;
+  letter-spacing: 3px;
+  margin: 18px 0 14px;
+  color: #3a1208;
+}
+
+.hero_block__poster-photo {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-linear-gradient(
+    45deg,
+    #b89358,
+    #b89358 6px,
+    #ab8648 6px,
+    #ab8648 12px
+  );
+  border: 3px solid #5a3a1a;
+  font-size: 80px;
+  color: #3a2410;
+  opacity: 0.85;
+}
+
+.hero_block__poster-inner h3 {
+  font-family: "ChineseRocks", "Rye", serif;
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 1px;
+  margin: 16px 0 4px;
+  text-transform: uppercase;
+}
+
+.hero_block__poster-inner p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero_block__poster-reward small {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero_block__poster-reward strong {
+  font-family: "ChineseRocks", "Rye", serif;
+  font-weight: 400;
+  font-size: 40px;
+  color: #7a1a10;
+}
+
+@media (max-width: 1000px) {
+  .hero_block {
+    height: auto;
+    min-height: 800px;
+    padding: 80px 6%;
+  }
+
+  .hero_block__poster {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero_block__stats {
+    gap: 22px;
+  }
+
+  .hero_block__btn {
+    width: 100%;
+    text-align: center;
+  }
+}

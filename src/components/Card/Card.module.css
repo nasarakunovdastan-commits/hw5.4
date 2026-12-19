@@ -1,0 +1,88 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(214, 168, 90, 0.12), transparent 55%),
+    #1b0d08;
+  border: 1px solid rgba(214, 168, 90, 0.35);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 30px;
+  width: 60px;
+  height: 4px;
+  background: #c0271c;
+  z-index: 2;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #d6a85a;
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.6);
+}
+
+.card__img {
+  position: relative;
+  height: 220px;
+  background-color: #2a140c;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: sepia(0.45) brightness(0.8) contrast(1.05);
+  transition: filter 0.4s ease;
+}
+
+.card:hover .card__img {
+  filter: sepia(0.1) brightness(0.95) contrast(1.05);
+}
+
+.card__img::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 90px;
+  background: linear-gradient(to top, #1b0d08, transparent);
+}
+
+.card__body {
+  position: relative;
+  padding: 0 30px 36px;
+  margin-top: -26px;
+  z-index: 1;
+}
+
+.card__num {
+  display: block;
+  margin-bottom: 10px;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-size: 54px;
+  line-height: 1;
+  color: rgba(214, 168, 90, 0.55);
+}
+
+.card h3 {
+  margin: 0 0 14px;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 34px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #bfae88;
+}
