@@ -3,7 +3,8 @@ import {
   Header, 
   HeroBlock, 
   InfoBlock, 
-  Footer
+  Footer,
+  Counter
 } from  './components';
 
 export const App = () => {
@@ -12,6 +13,7 @@ export const App = () => {
       <Header/>
       <HeroBlock/>
       <InfoBlock/>
+      <Counter/>
       <Footer/>
     </>
   );

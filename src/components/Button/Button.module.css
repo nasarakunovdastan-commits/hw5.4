@@ -1,0 +1,28 @@
+
+.button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.black {
+  background-color: #861010;
+  color: #fff;
+}
+
+.black:hover {
+  background-color: #333;
+}
+
+.white {
+  background-color: #fff;
+  color: #000;
+}
+
+.white:hover {
+  background-color: #ddd;
+}

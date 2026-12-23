@@ -1,0 +1,217 @@
+.counter {
+  position: relative;
+  padding: 90px 8%;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(192, 39, 28, 0.14),
+      transparent 70%
+    ),
+    #0b0402;
+  border-top: 1px solid rgba(214, 168, 90, 0.35);
+  border-bottom: 1px solid rgba(214, 168, 90, 0.35);
+  color: #f3e6c8;
+  font-family: "Special Elite", "Courier New", monospace;
+}
+
+.counter__inner {
+  display: flex;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.counter__box {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 50px 40px 40px;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at 20% 0%,
+      rgba(214, 168, 90, 0.12),
+      transparent 55%
+    ),
+    #1b0d08;
+  border: 1px solid rgba(214, 168, 90, 0.35);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+}
+
+.counter__box::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed rgba(214, 168, 90, 0.2);
+  pointer-events: none;
+}
+
+.counter__box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 40px;
+  width: 70px;
+  height: 4px;
+  background: #c0271c;
+}
+
+.counter__eyebrow {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid rgba(214, 168, 90, 0.6);
+  color: #d6a85a;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.counter__title {
+  margin: 20px 0 0;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 3px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.counter__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 20px 0;
+  color: #d6a85a;
+}
+
+.counter__divider span {
+  flex: 0 0 70px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d6a85a);
+}
+
+.counter__divider span:last-child {
+  background: linear-gradient(90deg, #d6a85a, transparent);
+}
+
+.counter__divider i {
+  font-style: normal;
+  font-size: 16px;
+}
+
+.counter__display {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 34px;
+  padding: 18px 10px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 2px solid rgba(214, 168, 90, 0.4);
+}
+
+.counter__currency {
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-size: 44px;
+  color: #d6a85a;
+}
+
+.counter__value {
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 110px;
+  line-height: 1;
+  letter-spacing: 3px;
+  color: #c8161d;
+  text-shadow:
+    0 4px 0 #2a0805,
+    0 10px 24px rgba(0, 0, 0, 0.7);
+}
+
+.counter__controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.counter__btn {
+  flex: 1;
+  padding: 10px 0 8px;
+  font-family: "ChineseRocks", "Oswald", sans-serif;
+  font-size: 44px;
+  line-height: 1;
+  color: #f3e6c8;
+  background: transparent;
+  border: 2px solid rgba(243, 230, 200, 0.6);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.counter__btn:hover {
+  background: rgba(243, 230, 200, 0.12);
+  border-color: #f3e6c8;
+}
+
+.counter__btn_primary {
+  color: #fff3d6;
+  background: #c0271c;
+  border-color: #c0271c;
+  box-shadow: 0 6px 0 #5b1410;
+}
+
+.counter__btn_primary:hover {
+  background: #d4311f;
+  border-color: #d4311f;
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #5b1410;
+}
+
+.counter__btn:active {
+  transform: translateY(4px);
+}
+
+.counter__reset {
+  padding: 6px 0;
+  font-family: "Special Elite", "Courier New", monospace;
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #bfae88;
+  background: transparent;
+  border: none;
+  border-bottom: 1px dashed rgba(214, 168, 90, 0.4);
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.counter__reset:hover {
+  color: #d6a85a;
+  border-color: #d6a85a;
+}
+
+@media (max-width: 560px) {
+  .counter {
+    padding: 60px 5%;
+  }
+
+  .counter__box {
+    padding: 44px 24px 32px;
+  }
+
+  .counter__value {
+    font-size: 84px;
+  }
+
+  .counter__btn {
+    font-size: 36px;
+  }
+}

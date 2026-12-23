@@ -1,8 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Rye&family=Special+Elite&display=swap");
 
+
 @font-face {
-  font-family: 'ChineseRocks';
-  src: url('/fonts/chinese_rocks_rg.ttf') format('truetype');
+  font-family: "ChineseRocks";
+  src: url("/fonts/chinese_rocks_rg.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -10,17 +11,18 @@
 
 .hero_block {
   position: relative;
-  background: url("assets/backg.png") no-repeat center;
+  background: url("../../assets/backg.png") no-repeat center;
   background-size: cover;
-  height: 800px;
+  min-height: 800px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 40px;
-  padding: 0 8%;
+  padding: 80px 8%;
   overflow: hidden;
   color: #f3e6c8;
   font-family: "Special Elite", "Courier New", monospace;
+  box-sizing: border-box;
 }
 
 .hero_block::before {
@@ -61,6 +63,7 @@
 
 .hero_block__content {
   max-width: 620px;
+  width: 100%;
 }
 
 .hero_block__eyebrow {
@@ -88,7 +91,7 @@
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.7));
 }
 
-.hero_block__title-top {
+.hero_block__title_top {
   grid-column: 1;
   grid-row: 1;
   font-family: "ChineseRocks", "Oswald", sans-serif;
@@ -97,7 +100,7 @@
   letter-spacing: 3px;
 }
 
-.hero_block__title-bottom {
+.hero_block__title_bottom {
   grid-column: 1;
   grid-row: 2;
   font-family: "ChineseRocks", "Oswald", sans-serif;
@@ -107,7 +110,7 @@
   margin-top: 4px;
 }
 
-.hero_block__title-num {
+.hero_block__title_num {
   grid-column: 2;
   grid-row: 1 / span 2;
   font-family: "ChineseRocks", "Oswald", sans-serif;
@@ -168,6 +171,7 @@
     transform 0.2s ease,
     background 0.2s ease,
     box-shadow 0.2s ease;
+  box-sizing: border-box;
 }
 
 .hero_block__btn--primary {
@@ -228,7 +232,7 @@
   transform: rotate(0deg) scale(1.03);
 }
 
-.hero_block__poster-inner {
+.hero_block__poster_inner {
   padding: 26px 22px;
   text-align: center;
   color: #3a2410;
@@ -241,9 +245,10 @@
     linear-gradient(160deg, #e9d3a1, #c9a566);
   border: 6px double #5a3a1a;
   position: relative;
+  box-sizing: border-box;
 }
 
-.hero_block__poster-inner::before {
+.hero_block__poster_inner::before {
   content: "";
   position: absolute;
   top: 10px;
@@ -255,7 +260,7 @@
   background: radial-gradient(circle at 30% 30%, #9a9a9a, #333);
 }
 
-.hero_block__poster-inner h2 {
+.hero_block__poster_inner h2 {
   font-family: "ChineseRocks", "Rye", serif;
   font-weight: 400;
   font-size: 56px;
@@ -264,7 +269,7 @@
   color: #3a1208;
 }
 
-.hero_block__poster-photo {
+.hero_block__poster_photo {
   height: 170px;
   display: flex;
   align-items: center;
@@ -282,7 +287,7 @@
   opacity: 0.85;
 }
 
-.hero_block__poster-inner h3 {
+.hero_block__poster_inner h3 {
   font-family: "ChineseRocks", "Rye", serif;
   font-weight: 400;
   font-size: 30px;
@@ -291,31 +296,32 @@
   text-transform: uppercase;
 }
 
-.hero_block__poster-inner p {
+.hero_block__poster_inner p {
   margin: 0 0 12px;
   font-size: 15px;
   letter-spacing: 3px;
   text-transform: uppercase;
 }
 
-.hero_block__poster-reward small {
+.hero_block__poster_reward small {
   display: block;
   font-size: 12px;
   letter-spacing: 3px;
   text-transform: uppercase;
 }
 
-.hero_block__poster-reward strong {
+.hero_block__poster_reward strong {
   font-family: "ChineseRocks", "Rye", serif;
   font-weight: 400;
   font-size: 40px;
   color: #7a1a10;
 }
 
+/* Планшеты */
 @media (max-width: 1000px) {
   .hero_block {
-    height: auto;
     min-height: 800px;
+    height: auto;
     padding: 80px 6%;
   }
 
@@ -325,12 +331,42 @@
 }
 
 @media (max-width: 560px) {
+  .hero_block {
+    min-height: 750px;
+    padding: 70px 6%;
+  }
+
+  .hero_block__title_top {
+    font-size: clamp(42px, 11vw, 65px);
+  }
+
+  .hero_block__title_bottom {
+    font-size: clamp(34px, 9vw, 55px);
+  }
+
+  .hero_block__title_num {
+    font-size: clamp(80px, 20vw, 130px);
+  }
+
   .hero_block__stats {
     gap: 22px;
+    flex-wrap: wrap;
+  }
+
+  .hero_block__stats strong {
+    font-size: 28px;
+  }
+
+  .hero_block__stats span {
+    font-size: 10px;
   }
 
   .hero_block__btn {
     width: 100%;
     text-align: center;
+  }
+
+  .hero_block__text {
+    font-size: 15px;
   }
 }
