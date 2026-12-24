@@ -3,6 +3,7 @@ import classes from "./Header.module.css";
 import { Modal } from "../Modal/Modal.jsx";
 import { Button } from "../Button/Button.jsx";
 import { navigationLinks } from "../shared/constants.js";
+import { ModalForm } from "../ModalForm/ModalForm.jsx";
 
 export const Header = () => {
   const [open, setOpen] = useState(false);
@@ -18,7 +19,7 @@ export const Header = () => {
   const contacts = [
     { short: "TG", text: "@rdr2_fan", href: "#" },
     { short: "DC", text: "RDR2 Fans", href: "#" },
-    { short: "@", text: "hello@rdr2-fan.ru", href: "#" },
+    { short: "@", text: "hello@gmail.com", href: "#" },
   ];
 
   return (
@@ -56,41 +57,6 @@ export const Header = () => {
             мы ответим, как только вернёмся с дела.
           </p>
 
-          <form
-            className={classes.contact__form}
-            onSubmit={(e) => e.preventDefault()}
-          >
-            <label className={classes.contact__field}>
-              <span className={classes.contact__label}>Имя</span>
-              <input
-                className={classes.contact__input}
-                type="text"
-                placeholder="Артур Морган"
-              />
-            </label>
-
-            <label className={classes.contact__field}>
-              <span className={classes.contact__label}>Почта</span>
-              <input
-                className={classes.contact__input}
-                type="email"
-                placeholder="arthur@van-der-linde.com"
-              />
-            </label>
-
-            <label className={classes.contact__field}>
-              <span className={classes.contact__label}>Сообщение</span>
-              <textarea
-                className={classes.contact__textarea}
-                placeholder="Расскажите, что у вас на уме..."
-              ></textarea>
-            </label>
-
-            <div className={classes.contact__submit}>
-              <Button type="submit">Отправить</Button>
-            </div>
-          </form>
-
           <div className={classes.contact__divider}>
             <span></span>
             <i>★</i>
@@ -110,6 +76,7 @@ export const Header = () => {
             ))}
           </div>
         </div>
+        <ModalForm />
       </Modal>
     </header>
   );
